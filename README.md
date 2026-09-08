@@ -2,6 +2,8 @@
 
 I'm Brooke, an aspiring environmental data scientist working to expand my technical skills in R and Python. ✨
 
+I am currently a Tech Analyst for the San Francisco Estuary Institute (SFEI) where I process water quality data for the Regional Monitoring Program (RMP). Much of my work is done in RStudio, Python, and SSMS.
+
 🌱 I earned a Master's of Environmental Data Science (MEDS) degree at the Bren School for Environmental Science & Management. I am originally from San Diego, California. My hobbies outside of coding include going for runs, hiking, and spending time outdoors with friends and animals. 
 
 ⭐ [My Personal Website](https://bgrazda.github.io/)
