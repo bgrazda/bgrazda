@@ -2,7 +2,7 @@
 
 I am currently a Tech Analyst for the San Francisco Estuary Institute (SFEI) where I process water quality data for the Regional Monitoring Program (RMP). Much of my work is done in RStudio, Python, and SSMS.
 
-I graduated from the Bren School for Environmental Science & Management with a Master's of Environmental Data Science (MEDS). Originally from SD, I am now based in San Francisco California. Away from the computer, I enjoy going for runs or a dip in the ocean, doing arts and crafts, strength training, photographing my travels, and baking sourdough. 
+I graduated from the Bren School for Environmental Science & Management with a Master's of Environmental Data Science (MEDS). Originally from SD, I am now based in San Francisco California. Away from the computer, I enjoy going for runs or a dip in the ocean, doing arts and crafts, strength training, taking photos of my travels, and baking sourdough. 
 
 ⭐ [My Personal Website](https://bgrazda.github.io/)
 
