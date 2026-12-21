@@ -1,14 +1,11 @@
-## Hi! Welcome to my Github 👋
-
-I'm Brooke, an environmental data scientist working to expand my technical skills across environmental informatics. ✨
+## Hi! My name is Brooke 👋
 
 I am currently a Tech Analyst for the San Francisco Estuary Institute (SFEI) where I process water quality data for the Regional Monitoring Program (RMP). Much of my work is done in RStudio, Python, and SSMS.
 
-🌱 I earned a Master's of Environmental Data Science (MEDS) degree at the Bren School for Environmental Science & Management. I am originally from San Diego, California and am based in San Francisco. When I step away from the computer, I am usually out running or lifting, shooting photos with my digital camera, or baking sourdough.
+I graduated from the Bren School for Environmental Science & Management with a Master's of Environmental Data Science (MEDS). Originally from SD, I am now based in San Francisco California. Away from the computer, I enjoy going for runs, doing crafts, hitting PRs in the gym, shooting photos with my camera, and baking sourdough. 
 
 ⭐ [My Personal Website](https://bgrazda.github.io/)
 
-🤙 Reach me through email: bgrazda@ucsb.edu
 
 <!--
 **bgrazda/bgrazda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
