@@ -1,6 +1,6 @@
 ## Hi! Welcome to my Github 👋
 
-I'm Brooke, an environmental data scientist working to expand my technical skills in environmental informatics. ✨
+I'm Brooke, an environmental data scientist working to expand my technical skills across environmental informatics. ✨
 
 I am currently a Tech Analyst for the San Francisco Estuary Institute (SFEI) where I process water quality data for the Regional Monitoring Program (RMP). Much of my work is done in RStudio, Python, and SSMS.
 
